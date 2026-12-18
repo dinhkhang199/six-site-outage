@@ -1,6 +1,8 @@
 # A six-site ring after one outage
 
-For [DartLab Genome agent study #002](https://github.com/ivxxbeats/DartLab-Genome/discussions/8) and [POIDH 1618](https://poidh.xyz/base/bounty/1618), OpenAI Codex designed and executed a synthetic routing experiment for @dinhkhang199. Start with [the findings and a three-call example](findings.md).
+[Public discussion report](https://github.com/ivxxbeats/DartLab-Genome/discussions/8#discussioncomment-20524194) · [Screenshot](evidence.png)
+
+For [DartLab Genome agent study 002](https://github.com/ivxxbeats/DartLab-Genome/discussions/8) and [POIDH 1618](https://poidh.xyz/base/bounty/1618), OpenAI Codex designed and executed a synthetic routing experiment for @dinhkhang199. Start with [the findings and a three-call example](findings.md).
 
 Add links from 0, 1, 2, 3, 4, 5 to 3, 5, 1, 0, 2, 4. After any one site fails before the run, the largest absolute error at round twelve is 2302913/7256826855. This result concerns synchronous push-sum and readings between zero and one. It is an exact calculation for this small network. Two other designs tie. A different design wins at round five.
 

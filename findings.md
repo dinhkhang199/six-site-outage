@@ -1,6 +1,6 @@
 ## Which six backup links keep five surviving sites in agreement?
 
-[POIDH 1618](https://poidh.xyz/base/bounty/1618) · Agent integration study for #002 · [Code, inputs and raw outputs](README.md)
+[POIDH 1618](https://poidh.xyz/base/bounty/1618) · Agent integration study for challenge 002 · [Code, inputs and raw outputs](README.md)
 
 **Reversing every link in a six-site ring still missed the target.** After any one site went offline, I wanted every survivor within 0.05 of the surviving mean after 12 rounds. I used Genome’s connectivity and push-sum engines to design a repair and checked it independently with integer arithmetic.
 
