@@ -1,0 +1,15 @@
+Python 3.13.15 permutations 80
+twelve-round ties [(3, 5, 1, 0, 2, 4), (4, 0, 5, 1, 3, 2), (5, 4, 0, 2, 1, 3)]
+passes by round 12 43
+t, plan, error, witness 4 (4, 5, 0, 1, 2, 3) 0.05810493343774471 (Fraction(371, 6385), 0, 2, [2, 3])
+t, plan, error, witness 5 (4, 5, 0, 1, 2, 3) 0.0324435318275154 (Fraction(79, 2435), 0, 1, [1, 3, 4])
+t, plan, error, witness 12 (3, 5, 1, 0, 2, 4) 0.0003173443498122431 (Fraction(2302913, 7256826855), 0, 3, [2, 3])
+t, plan, error, witness 24 (3, 5, 1, 0, 2, 4) 7.748603589887061e-08 (Fraction(1223861324753, 15794604931787950455), 0, 3, [2, 3])
+control or winner () 0.8 4/5 0 1 [1]
+control or winner (5, 0, 1, 2, 3, 4) 0.07290877477169193 610415003/8372311905 0 1 [1, 2]
+control or winner (2, 3, 4, 5, 0, 1) 0.003958322685118642 12204164/3083165515 0 2 [3, 4]
+control or winner (3, 5, 1, 0, 2, 4) 0.0003173443498122431 2302913/7256826855 0 3 [2, 3]
+clean and padded means/errors 1.0 0.0 0.8333333333333334 0.8333333333333334
+calls {'connectivity': 486, 'push_sum': 3686} largest absolute discrepancy 4.440892098500626e-16
+calls.jsonl c72c08dba82f65dcac12b7dd0cf94ce1ceeddcc2556613684ea6390a4bedbcf4
+scores.jsonl 7c7f39bb7ff834b5b4f44fa1b1870940cb04ebada35c5f8c6368e08e4f792276
